@@ -1,0 +1,9 @@
+[Plugin]
+Loader=python3
+Module=favorites
+IAge=3
+Name=Favorites
+Description=Favorite files and folders (local or sftp) as a tree in the side panel
+Icon=starred
+Authors=Built with Claude
+Version=1.1
